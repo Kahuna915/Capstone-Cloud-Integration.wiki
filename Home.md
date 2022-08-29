@@ -1,3 +1,3 @@
 Welcome to the Capstone-Design wiki!
 
-** [[Topic Selection]]
+* [[Topic Selection]]
