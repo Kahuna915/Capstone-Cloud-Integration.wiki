@@ -5,3 +5,11 @@ I have always been interested in the cloud and how it operates, but I also am in
 * Creating a cloud service using AWS or Azure
 * Creating a monitoring system that looks through logs and determines if anything is suspicious. 
 * Once it finds suspicious activity automatically change the access rules to block exfiltration for that particular connection. 
+
+### Useful Links & Thoughts
+
+* https://www.microsoft.com/en-us/research/publication/fighting-the-fog-of-war-automated-incident-detection-for-cloud-systems-2/
+* https://www.ijert.org/cloud-based-malware-detection-system
+* https://projectchampionz.com.ng/2018/05/04/management-system-cloud-computing/
+* https://www.semanticscholar.org/paper/Automatic-Detection-Model-of-Malware-Signature-for-Wu-Zhang/df0e9f4eb4548199af1772d43d31bcff6cb91a68
+* Google cloud IDS
