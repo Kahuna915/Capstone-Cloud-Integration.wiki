@@ -1,0 +1,11 @@
+
+| Number | Citation |
+| --- | --- |
+| 1 | Alshehri, Asma, and Ravi Sandhu. “Access Control Models for Virtual Object Communication in Cloud-Enabled IoT,” 16–25. IEEE Computer Society, 2017. https://doi.org/10.1109/IRI.2017.60. |
+| 2 | English, Evan Michael, Daniel Paul Stacey, Syed Rizvi, and Donte Perino. “Cloud Reliability and Independence Standard: A Three Tiered System for Optimal Cloud Storage,” 69–74. IEEE Computer Society, 2017. https://doi.org/10.1109/ICSSA.2017.15. |
+| 3 | Ponte, Nayane, Fernando Trinta, Ricardo Viana, Rossana Andrade, Vinícius Garcia, and Rodrigo Assad. “A Service-Oriented Architecture for Billing Resources in IaaS Cloud Platforms.” In Proceedings of the 30th Annual ACM Symposium on Applied Computing, 1719–21. SAC ’15. New York, NY, USA: Association for Computing Machinery, 2015. https://doi.org/10.1145/2695664.2719244. | 
+| 4 | Wachs, Matthew, Lianghong Xu, Arkady Kanevsky, and Gregory R. Ganger. “Exertion-Based Billing for Cloud Storage Access.” In Proceedings of the 3rd USENIX Conference on Hot Topics in Cloud Computing, 7. HotCloud’11. USA: USENIX Association, 2011. |
+| 5 | “Welcome to Faulkner’s Advisory for IT Studies.” Accessed September 17, 2022. http://www.faulkner.com.cobalt.champlain.edu/products/faulknerlibrary/. |
+| 6 | Ye, Xinfeng. “Access Control for Cloud Applications.” In 2015 IEEE 12th Intl Conf on Ubiquitous Intelligence and Computing and 2015 IEEE 12th Intl Conf on Autonomic and Trusted Computing and 2015 IEEE 15th Intl Conf on Scalable Computing and Communications and Its Associated Workshops (UIC-ATC-ScalCom), 970–77. Beijing: IEEE, 2015. https://doi.org/10.1109/UIC-ATC-ScalCom-CBDCom-IoP.2015.183. |
+| 7 | ———. “Access Control for Cloud Applications,” 970–77. IEEE Computer Society, 2015. https://doi.org/10.1109/UIC-ATC-ScalCom-CBDCom-IoP.2015.183. |
+| 8 | Zhang, Zihao, Huiqi Hu, Zhihui Xue, Changcheng Chen, Yang Yu, Cuiyun Fu, Xuan Zhou, and Feifei Li. “SLIMSTORE: A Cloud-Based Deduplication System for Multi-Version Backups,” 1841–46. IEEE Computer Society, 2021. https://doi.org/10.1109/ICDE51399.2021.00164. |
