@@ -6,3 +6,5 @@ The integration of AWS or Azure into cyber.local to create one spot where user a
 * Figure out how to create a system within the cloud that creates all accounts for the entire school. (Script or automatically)
 * Link billing and have that done automatically each month
 * Create a report and document everything along the way. 
+
+* [Design Project 1 Objectives]
