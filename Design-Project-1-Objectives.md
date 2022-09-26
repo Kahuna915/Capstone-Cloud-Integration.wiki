@@ -21,3 +21,6 @@ Organization Set up (Tanner)
     - Cloudtrail for organizations
     - Audit manage
     - AWS Detective
+
+## Working demo for  October 16th:
+    - test organization configured with Admin accounts set up, some consolidated billing, and student accounts created.
