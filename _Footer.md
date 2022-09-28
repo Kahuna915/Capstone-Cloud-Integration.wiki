@@ -1,2 +1,1 @@
-### [[Design Project 1 Objectives]]
-### [[References]]
+By Alex Kelly, Tanner Weinacker, Siddarth Ramdas, Noah Stiles
