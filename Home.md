@@ -5,4 +5,7 @@ Welcome to the Capstone-Design wiki!
         * [[MindMap]]
         * [[Design Project 1 Objectives]]
             * [[Admin Account Roles & Service Account Policies]]
+            * [[Consolidated Billing]]
+            * [[Test AD Plan]]
+            * [[Admin Logging]]
         * [[References]]
