@@ -116,7 +116,7 @@ Minimum Ports:
 > TCP/UDP 53 - DNS  
 > TCP/UDP 88 - Kerberos Authentication  
 > TCP/UDP 389 - LDAP  
-VPC must not be configured with the following endpoints:
+VPC must not be configured with the following endpoints:  
 > [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-to-vpc-interface-endpoint.html)   
 > [CloudWatch VPC endpoint](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-and-interface-VPC.html)  
 > [System Manager VPC](https://docs.aws.amazon.com/systems-manager/latest/userguide/setup-create-vpc.html)  
