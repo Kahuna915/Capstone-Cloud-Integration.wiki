@@ -21,6 +21,9 @@ According to Amazon, “When you create an organization trail in the console, or
 
 The role name is called AWSServiceRoleForCloudTrail. Additionally, any account added to the organization will automatically be added to the CloudTrail Log system. This means Administrators can see their activity immediately.
 
+We will also be looking into an audit system as well as AWS Detective.
+
+
 ### Useful links:
 https://aws.amazon.com/cloudtrail/features/
 https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html
