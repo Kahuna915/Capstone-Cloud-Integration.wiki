@@ -22,6 +22,44 @@
     - aws iam attach-group-policy --group-name Admins --policy-arn arn:aws:iam::aws:policy/AdministratorAccess
 
 ## Account Roles and policies:
+
+| AWS Service List  | Description |
+| ------------- | ------------- |
+| Amazon EC2  | Content Cell  |
+| Amazon S3  | Content Cell  |
+| AWS Aurora | Content Cell  |
+| Amazon DynamoDB | Content Cell  |
+| Amazon RDS  | Content Cell  |
+| Amazon Lambda  | Content Cell  |
+| Amazon VPC  | Controls the virtual networking environment, such as resource placement, connectivity and security.   |
+| Amazon CloudFront  | Delivers data with high speed and low latency.   |
+| AWS Elastic Beanstalk  | Supports running and managing web applications.  |
+| Amazon EC2 Auto-Scaling  | AWS Service that scales computing capacity to meet the demands accurately. It adds or removes EC2 instances automatically.  |
+| Amazon ElastiCache  | Fully-managed, flexible, in-memory caching AWS service. Helps to increase performance of applications and databases  |
+| Amazon S3 Glacier | Archive storage in the cloud at very low cost. There is instant retrieval, flexible retrieval and deep archive.   |
+| Amazon Lightsail  | Website and applications building AWS Service.   |
+| Amazon Sagemaker  | AWS service that allows building, training and deploying machine learning models at a large capacity.  |
+| Amazon SNS  | Simple Notification Service; is a messaging service between application to application (A2P) and Appllication to Person (A2Person).  |
+| Amazon EBS | Elastic Block Store; a block storage service. Supports scaling high-performance workloads such as SAP, Oracle and Microsoft products. |
+| Amazon Kinesis | Analyses the video and data streams; it collects processes, and analyzes all types of streaming data. |
+| Amazon Elastic File System (EFS)  | Fully managed file system for Amazon EC2.   |
+| AWS IAM  | Identity and Access Management service offered to securely access the applications and resources.   |
+| Amazon SQS  | Messaging queuing service. There's two types of message queuing services: SQS standard and SQS FIFO. |
+| Amazon RedShift | Warehousing service, allows analysis of all data in databases, lakes, warehouses and third- party data. |
+| Amazon Cloudwatch| Monitors cloud resources and applications keenly. Can get a complete view of the health of AWS resources, applications and services running on AWS and on premises.  |
+| Amazon Chime  | Communication service. Offers audio calling, video calling and screen sharing capabilities.   |
+| Amazon Cognito | Identity management AWS service. Allows easier sign in and access to web and mobile apps.  |
+| Amazon Inspector  | Automated vulnerability management service. Allows scanning for software vulnerability's and unwanted network exposure.  |
+| Amazon AWS Firewall Manager | Central management service of firewall rules across all firewall applications and accounts.  |
+| Amazon Appflow  | No-code service that allows the integration of Software as a Service applications and AWS services. It automates dataflows integrating third-party application and AWS services without using codes. |
+| Amazon Route 53 | Cloud DNS service. Allows end users to connect with Amazon EC2, Elastic load balancers, S3 Buckets and outside AWS.  |
+| AWS Cloud Formation  | Creates and manages resources with templates. A single platform which handles all AWS accounts across the globe. Automtes resource management with AWS service integration and offers turnkey application distribution and governance controls.  |
+| AWS Key Management Service (KMS) | Manages the creation and control of encryption keys.   |
+
+
+
+
+
 - All Accounts:
     - All accounts should have MFA
     - Passwords that expire at the end of each semester or year
@@ -58,7 +96,10 @@
 - Possibly keep access to only those within that US-region1 or limit to specific IP addresses
 - Should create a video for students to know how to properly access their cloud environment and other videos for admins to know security policies and how infrastructure is placed. 
 - Should have a risk assessment taken yearly if not every half a year to make sure vulnerabilities are being fixed as they are found. 
-### Link to Services Provided by AWS:
+
+
+
+### Refrences:
 https://mindmajix.com/top-aws-services 
 
 https://blog.rsisecurity.com/understanding-cloud-security-policy-nists-recommendations/ 
