@@ -4,5 +4,5 @@
             * [[Admin Account Roles & Service Account Policies]]
             * [[Consolidated Billing]]
             * [[AWS Organization Set up]]
-            * [[Admin Logging]]
+            * [[https://github.com/Kahuna915/Capstone-Design/wiki/AWS-Logging-System]]
         * [References](https://github.com/Kahuna915/Capstone-Design/wiki/References)
