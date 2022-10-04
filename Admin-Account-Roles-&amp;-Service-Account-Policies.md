@@ -57,7 +57,7 @@
 - Use firewall software to restrict access to the infrastructure, only open ports if they have reasons to be open, and make closed ports as part as the default security policy
 - Possibly keep access to only those within that US-region1 or limit to specific IP addresses
 - Should create a video for students to know how to properly access their cloud environment and other videos for admins to know security policies and how infrastructure is placed. 
-- Should have a risk assessment taken yearly if not every half a year to make sure vulnerablities are being fixed as they are found. 
+- Should have a risk assessment taken yearly if not every half a year to make sure vulnerabilities are being fixed as they are found. 
 ### Link to Services Provided by AWS:
 https://mindmajix.com/top-aws-services 
 
