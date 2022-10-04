@@ -23,7 +23,7 @@
 
 ## Account Roles and policies:
 
-| AWS Service List  |  Brief Description | | 
+| AWS Service List  |  Brief Description | 
 | ------------- | ------------- |
 | Amazon EC2  | A secure, reliable, performing computing infrastructure meeting business demands.  |
 | Amazon S3  | Object Storage AWS service, highly scalable. Helps users access any quantity of data from anywhere. |
