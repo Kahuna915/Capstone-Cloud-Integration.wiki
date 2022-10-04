@@ -60,6 +60,7 @@
 - Should have a risk assessment taken yearly if not every half a year to make sure vulnerabilities are being fixed as they are found. 
 ### Link to Services Provided by AWS:
 https://mindmajix.com/top-aws-services 
+
 https://blog.rsisecurity.com/understanding-cloud-security-policy-nists-recommendations/ 
 
    
