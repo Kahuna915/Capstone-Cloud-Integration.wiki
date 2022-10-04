@@ -23,14 +23,14 @@
 
 ## Account Roles and policies:
 
-| AWS Service List  | Description |
+| AWS Service List  |  Brief Description | | 
 | ------------- | ------------- |
-| Amazon EC2  | Content Cell  |
-| Amazon S3  | Content Cell  |
-| AWS Aurora | Content Cell  |
-| Amazon DynamoDB | Content Cell  |
-| Amazon RDS  | Content Cell  |
-| Amazon Lambda  | Content Cell  |
+| Amazon EC2  | A secure, reliable, performing computing infrastructure meeting business demands.  |
+| Amazon S3  | Object Storage AWS service, highly scalable. Helps users access any quantity of data from anywhere. |
+| AWS Aurora | A MySQL and PostgreSQL compatible relational database with high performance. Five times faster than standard MySQL databases. |
+| Amazon DynamoDB | Fully managed and server less NoSQL database AWS service.  |
+| Amazon RDS  | Managed Relational Database AWS Service for MYSQL, PostgreSQL, Oracle, SQL Server, and MariaDB.   |
+| Amazon Lambda  | Server less and event-driven computing AWS service. Runs codes automatically.  |
 | Amazon VPC  | Controls the virtual networking environment, such as resource placement, connectivity and security.   |
 | Amazon CloudFront  | Delivers data with high speed and low latency.   |
 | AWS Elastic Beanstalk  | Supports running and managing web applications.  |
