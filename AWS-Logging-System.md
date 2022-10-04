@@ -1,6 +1,6 @@
 # CloudTrail Solution 
 
-We will be using CloudTrail and possibly other logging applications to implement into our organization.
+We will be using CloudTrail and possibly other logging applications such as AWS Detective to implement into our organization.
 
 ![](https://d1.awsstatic.com/product-marketing/CloudTrail/Product-Page-Diagram-AWSX-CloudTrail_How-it-Works.d2f51f6e3ec3ea3b33d0c48d472f0e0b59b46e59.png)
 
@@ -20,8 +20,6 @@ To do that, we need make sure we have the proper permissions for an IAM user or 
 According to Amazon, “When you create an organization trail in the console, or when you enable CloudTrail as a trusted service in Organizations, this creates a service-linked role to perform logging tasks in your organization's member accounts.”
 
 The role name is called AWSServiceRoleForCloudTrail. Additionally, any account added to the organization will automatically be added to the CloudTrail Log system. This means Administrators can see their activity immediately.
-
-We will also be looking into an audit system as well as AWS Detective.
 
 
 ### Useful links:
