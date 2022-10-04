@@ -11,6 +11,7 @@ We will be using CloudTrail and possibly other logging applications such as AWS 
 * Always on: CloudTrail is always monitoring events and keeping a record of them for 90-days
 * You can configure CloudTrail to monitor multiple accounts in a single location which can help when creating new accounts to an organization
 * Log files can be encrypted to ensure that it hasn’t been modified
+* Logs will be stored in the Amazon S3 bucket 
 
 ## Goal and Tasks:
 
