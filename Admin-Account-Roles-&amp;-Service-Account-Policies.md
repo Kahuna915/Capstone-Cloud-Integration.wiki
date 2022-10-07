@@ -65,7 +65,7 @@
     - Passwords that expire at the end of each semester or year
 - Admin II
     - Should be select few, Professors, Capstone Team and that is it. 
-    - Complete access across the board to everything, wants capstone team graduates; accounts should be immediately deleted/disabled
+    - Complete access across the board to everything, once capstone team graduates; accounts should be immediately deleted/disabled
     - Should be focused on billing 
     - Admins should have MFA or Two factor security keys
 
