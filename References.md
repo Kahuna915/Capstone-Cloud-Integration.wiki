@@ -21,3 +21,7 @@
 | 18 | “Admin Account - AWS Directory Service.” Accessed September 26, 2022. https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_getting_started_admin_account.html. |
 | 19 | “AWS Managed Policies for AWS Account Management - AWS Account Management.” Accessed September 26, 2022. https://docs.aws.amazon.com/accounts/latest/reference/security-managed-policies.html. |
 | 20 | P, Girish V. “AWS IAM Policies with Examples.” Tensult Blogs (blog), December 9, 2019. https://medium.com/tensult/aws-policies-with-examples-8340661d35e9. |
+| 21 |  |
+| 22 |  |
+| 2 |  |
+| 2 |  |
