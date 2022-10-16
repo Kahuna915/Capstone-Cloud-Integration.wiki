@@ -1,3 +1,5 @@
+# Deliverable Statement
+For this checkpoint, our team set out to create a test organization including security features, account creation, billing, and potentially logging. This test organization aims to create an environment in which the team can experiment with various AWS services. From creating IAM accounts to finding new features for billing, a test environment is a growth tool for the team. 
 # Goals for DP1
 Organization Set up (Tanner)
     
@@ -16,7 +18,7 @@ Organization Set up (Tanner)
     - Potentially provision credits
 - Test AD plan (Tanner)
     - Aws CLI- create accounts
-    - Integrate of a few admin accounts to cloud...Adams
+    - Integrate a few admin accounts to cloud...Adams
 - Admin logging (Sid)
     - Cloudtrail for organizations
     - Audit manage
