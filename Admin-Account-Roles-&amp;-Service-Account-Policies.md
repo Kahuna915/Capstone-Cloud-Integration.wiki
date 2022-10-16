@@ -98,7 +98,7 @@
 - Should have a risk assessment taken yearly if not every half a year to make sure vulnerabilities are being fixed as they are found. 
 
 ## Documentation
-* [[Demo1 IAM | IAM Identity Center]]
+* [[Demo1 IAM & IAM Identity Center]]
 
 ### Refrences:
 https://mindmajix.com/top-aws-services 
