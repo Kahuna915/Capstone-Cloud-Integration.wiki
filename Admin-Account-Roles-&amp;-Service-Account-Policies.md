@@ -97,7 +97,8 @@
 - Should create a video for students to know how to properly access their cloud environment and other videos for admins to know security policies and how infrastructure is placed. 
 - Should have a risk assessment taken yearly if not every half a year to make sure vulnerabilities are being fixed as they are found. 
 
-
+## Documentation
+* [[Demo1 IAM | IAM Identity Center]]
 
 ### Refrences:
 https://mindmajix.com/top-aws-services 
