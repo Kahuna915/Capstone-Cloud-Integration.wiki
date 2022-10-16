@@ -21,17 +21,17 @@
 | 18 | “Admin Account - AWS Directory Service.” Accessed September 26, 2022. https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_getting_started_admin_account.html. |
 | 19 | “AWS Managed Policies for AWS Account Management - AWS Account Management.” Accessed September 26, 2022. https://docs.aws.amazon.com/accounts/latest/reference/security-managed-policies.html. |
 | 20 | P, Girish V. “AWS IAM Policies with Examples.” Tensult Blogs (blog), December 9, 2019. https://medium.com/tensult/aws-policies-with-examples-8340661d35e9. |
-| 21 | https://aws.amazon.com/premiumsupport/knowledge-center/restrict-ec2-iam/ |
-| 22 | https://stackoverflow.com/questions/53002205/hide-ec2-instances-from-other-iam-users |
-| 23 | https://www.youtube.com/watch?v=Ragz-TekLBM |
-| 24 | https://www.quora.com/Can-an-IAM-user-restrict-another-IAM-user-from-ec2-instance-usage |
-| 25 | https://d1.awsstatic.com/whitepapers/aws-setting-up-multiuser-environments-education.pdf |
-| 26 | https://cloudonaut.io/aws-sso-instead-of-iam-users/ |
-| 27 | https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-policy-structure.html#ec2-supported-iam-actions-resources |
-| 28 | https://aws.amazon.com/iam/faqs/ |
-| 29 | https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html |
-| 30 | https://docs.aws.amazon.com/service-authorization/latest/reference/list_amazonec2.html |
-| 31 | https://docs.aws.amazon.com/IAM/latest/UserGuide/access_controlling.html#access_controlling-resources |
-| 32 | https://docs.aws.amazon.com/IAM/latest/UserGuide/access_controlling.html |
-| 33 | https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html |
-| 34 | https://docs.aws.amazon.com/ARG/latest/userguide/resource-groups.html |
+| 21 | Restrict access of users to specific EC2 resources - aws.amazon.com. (n.d.). Retrieved October 16, 2022, from https://aws.amazon.com/premiumsupport/knowledge-center/restrict-ec2-iam/  |
+| 22 | Rao, P., Pavan RaoPavan Rao 41111 gold badge88 silver badges2828 bronze badges, BraveNewCurrencyBraveNewCurrency 12.4k22 gold badges4141 silver badges5050 bronze badges, &amp; Kevin SeamanKevin Seaman 63233 silver badges99 bronze badges. (1966, February 1). Hide EC2 instances from other IAM users. Stack Overflow. Retrieved October 16, 2022, from https://stackoverflow.com/questions/53002205/hide-ec2-instances-from-other-iam-users  |
+| 23 | YouTube. (2019). YouTube. Retrieved October 16, 2022, from https://www.youtube.com/watch?v=Ragz-TekLBM.  |
+| 24 | What is the difference between an IAM user and an IAM role in AWS? - quora. (n.d.). Retrieved October 16, 2022, from https://www.quora.com/What-is-the-difference-between-an-IAM-user-and-an-IAM-role-in-AWS  |
+| 25 | Archived: Setting up multi-user environments in AWS. (n.d.). Retrieved October 16, 2022, from https://d1.awsstatic.com/whitepapers/aws-setting-up-multiuser-environments-education.pdf  |
+| 26 | Wittig, A. (2022, October 14). Have you replaced IAM users with AWS sso yet? cloudonaut. Retrieved October 16, 2022, from https://cloudonaut.io/aws-sso-instead-of-iam-users/  |
+| 27 | Policy structure - amazon elastic compute cloud. (n.d.). Retrieved October 16, 2022, from https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-policy-structure.html  |
+| 28 | Whitehouse-Grant-Christ, I. H. V. (2011). IAM. Amazon. Retrieved October 16, 2022, from https://aws.amazon.com/iam/faqs/ |
+| 29 | Whitehouse-Grant-Christ, I. H. V. (2011). IAM. Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html  |
+| 30 | U.S. G.P.O. (1984). National Marine Fisheries Service Authorization: Report (to accompany S. 2463). Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/service-authorization/latest/reference/list_amazonec2.html  |
+| 31 | Whitehouse-Grant-Christ, I. H. V. (2011). IAM. Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/IAM/latest/UserGuide/access_controlling.html#access_controlling-resources  |
+| 32 | Whitehouse-Grant-Christ, I. H. V. (2011). IAM. Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/IAM/latest/UserGuide/access_controlling.html  |
+| 33 | Whitehouse-Grant-Christ, I. H. V. (2011). IAM. Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html  |
+| 34 | Müller Roland A. (2009). ARG. Amazon. Retrieved October 16, 2022, from https://docs.aws.amazon.com/ARG/latest/userguide/resource-groups.html  |
