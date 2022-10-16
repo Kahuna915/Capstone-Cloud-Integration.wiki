@@ -130,6 +130,8 @@ Able to enable MFA if an existing RADIUS infrastructure is on-prem
 
 Note: If a user is mapped to multiple roles, the user will be presented with a choice at sign-in as to which role they want to assume. The user session is valid for 1 hour.  
 
+# Documentation
+[Organization Setup]
 
 ## Useful Links
 **Quotas**  
