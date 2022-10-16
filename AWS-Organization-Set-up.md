@@ -123,6 +123,16 @@ VPC must not be configured with the following endpoints:
 > [Security Token Service VPC](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_sts_vpce.html)  
   
 
+# AWS Control Tower
+https://aws.amazon.com/controltower/?org_product_faq_CT&control-blogs.sort-by=item.additionalFields.createdDate&control-blogs.sort-order=desc  
+
+# AWS Root User
+**To Transfer the root user**
+- Sign in and select the account drop down, from there select account
+- Edit > Account Settings
+- Edit the existing account credentials (Switch to the new account credentials)
+- Save changes and click done
+
 ## Features
 
 Take from existing security policies such as password expiration, password history, and account lockout policies.  
