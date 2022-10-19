@@ -1,4 +1,7 @@
-Project Kanbam
+# Design Project1 - Basic Organization Setup with AWS
+> Here we will setup our test environment for cyber.local cloud. We will then build upon this in the second half of the semester to make it fully functional. 
+
+[Project Kanbam](https://github.com/users/Kahuna915/projects/1)
 ***
 ### Executive Overview:
 The integration of AWS or Azure into cyber.local to create one spot where user accounts, networks and billing are all centrally managed is fascinating. I reached out to Professor Adam Goldstein upon hearing about this and began asking questions. Growing up I have been very much intrigued in the Cloud because I believe that is the direction that life is moving everything will wind up in the cloud at some point and so for my capstone, I wanted to explore/familiarize myself with it. I want to help to create an easier life for the faculty at Champlain for all they have done for me. I believe the way forward is by moving the creation of user accounts, network managing and all billing to the cloud is the way forward. My goal would be to first get a cloud-based server operational, followed by linking in all the networks from Champlain, from cyber.local, leahycenter.internal to the cloud and then from here creating a script or an autonomous system that creates accounts, and handles the billing(Presumably billing would be the easier part). 
