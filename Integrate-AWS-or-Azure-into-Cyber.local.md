@@ -22,4 +22,5 @@ The integration of AWS or Azure into cyber.local to create one spot where user a
     * [[AWS Organization Set up]]
 * [Design Topic 1 Demo](https://drive.google.com/file/d/1gQSt7DG4QgdXt78Zg9dTCqEmhCiGfjaw/view?usp=sharing)
 ## Reflection
+- Due to Covid19 we had some missed time meeting with the client. Especially with getting a card for funding. But were able to find workarounds. All together the tasks assigned have been completed in time and overall are happy with our success. 
 * [[References]]
