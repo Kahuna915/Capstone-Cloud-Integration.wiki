@@ -5,7 +5,7 @@ Welcome to the Capstone-Design wiki!
 
 * [[Topic Selection]]
     * [[Integrate AWS or Azure into Cyber.local]]
-        * [[Design Project 1 Objectives]]
+        * [[Design Project 1 Objectives Sep 15th - Oct 16th]]
         * [Design Topic 1 Demo Video](https://drive.google.com/file/d/1gQSt7DG4QgdXt78Zg9dTCqEmhCiGfjaw/view?usp=sharing)
         * [[Design Project 2 Objectives Oct 16th - November 3rd]]
         * [[Design Project 2 Demo Video]]
