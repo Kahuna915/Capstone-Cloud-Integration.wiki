@@ -19,7 +19,7 @@ The integration of AWS or Azure into cyber.local to create one spot where user a
 
 ***
 # September 15th - October 16th
-* [[Design Project 1 Objectives Sep 15th Oct 16th]]
+* [Design Project 1 Objectives Sep 15th Oct 16th](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-1-Objectives-Sep-15th---Oct-16th)
     * [[Admin Account Roles & Service Account Policies]]
     * [[Consolidated Billing]]
     * [[AWS Organization Set up]]
@@ -29,6 +29,6 @@ The integration of AWS or Azure into cyber.local to create one spot where user a
 
 *** 
 # October 16th - November 3rd
-* [[Design Project 2 Objectives Oct 16th November 3rd]]
+* [Design Project 2 Objectives Oct 16th November 3rd](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-2-Objectives-Oct-16th---November-3rd)
 
 * [[References]]
