@@ -1,10 +1,23 @@
+Project Kanbam
+***
+### Executive Overview:
 The integration of AWS or Azure into cyber.local to create one spot where user accounts, networks and billing are all centrally managed is fascinating. I reached out to Professor Adam Goldstein upon hearing about this and began asking questions. Growing up I have been very much intrigued in the Cloud because I believe that is the direction that life is moving everything will wind up in the cloud at some point and so for my capstone, I wanted to explore/familiarize myself with it. I want to help to create an easier life for the faculty at Champlain for all they have done for me. I believe the way forward is by moving the creation of user accounts, network managing and all billing to the cloud is the way forward. My goal would be to first get a cloud-based server operational, followed by linking in all the networks from Champlain, from cyber.local, leahycenter.internal to the cloud and then from here creating a script or an autonomous system that creates accounts, and handles the billing(Presumably billing would be the easier part). 
+### Map Overview:
+* [[MindMap]]
+***
 
 # Objectives:
-* Create a massive cloud server
+* Create a massive AWS server
 * Link Champlain Networks
 * Figure out how to create a system within the cloud that creates all accounts for the entire school. (Script or automatically)
 * Link billing and have that done automatically each month
 * Create a report and document everything along the way. 
 
 
+***
+# September 15th - October 16th
+* [[Design Project 1 Objectives]]
+    * [[Admin Account Roles & Service Account Policies]]
+    * [[Consolidated Billing]]
+    * [[AWS Organization Set up]]
+* [[References]]
