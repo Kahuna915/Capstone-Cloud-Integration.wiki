@@ -15,4 +15,4 @@ For this checkpoint, our team set out to create a fully functional organization 
     - AWS Detective
 
 ## Working demo for November 3rd:
-    - test organization configured with Admin accounts set up, some consolidated billing, networks defined, logging system in place, and federated login structure and student accounts created.
+- test organization configured with Admin accounts set up, some consolidated billing, networks defined, logging system in place, and federated login structure and student accounts created.
