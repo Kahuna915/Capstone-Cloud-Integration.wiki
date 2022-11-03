@@ -22,5 +22,5 @@
     - Audit manage
     - AWS Detective
 
-## Working demo for November 3rd:
+## Working demo for November 15th:
 - test organization configured with Admin accounts set up, some consolidated billing, networks defined, logging system in place, and federated login structure and student accounts created.
