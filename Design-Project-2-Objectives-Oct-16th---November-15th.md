@@ -9,13 +9,9 @@
 ***
 
 # Tasks/Goals for DP2:
-- Provisioning a single resource to a singular student and not allowing students to see each other
 * [[Provisioning a single Resource to a student without seeing each other.]]
-
-- Federated Login/ SSO W/Cyber.Local
-    
-
-- Automated account creation using AWS CLI
+* [[Federated Login/ SSO W/Cyber.Local]]
+* [[Automated account creation using AWS CLI]]
 
 
 
