@@ -1,1 +1,1 @@
-By Alex Kelly, Tanner Weinacker, Siddarth Ramdas, Noah Stiles
+By Alex Kelly, Tanner Weinacker, Noah Stiles
