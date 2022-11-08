@@ -1,8 +1,7 @@
 # Deliverable Statement
 For this checkpoint, our team set out to create a test organization including security features, account creation, billing, and potentially logging. This test organization aims to create an environment in which the team can experiment with various AWS services. From creating IAM accounts to finding new features for billing, a test environment is a growth tool for the team. 
 # Goals for DP1
-Organization Set up (Tanner)
-    
+Organization Set up (Tanner)    
 - Admin accounts/ roles (Noah)
     - MFA
     - Super admin for faculty
@@ -23,6 +22,12 @@ Organization Set up (Tanner)
     - Cloudtrail for organizations
     - Audit manage
     - AWS Detective
+
+***
+### Documentation
+* [[Admin Account Roles & Service Account Policies]]
+* [[Consolidated Billing]]
+* [[AWS Organization Set up]]
 
 ## Working demo for  October 16th:
     - test organization configured with Admin accounts set up, some consolidated billing, and student accounts created.
