@@ -9,8 +9,17 @@
 ***
 
 # Tasks/Goals for DP2:
+- Provisioning a single resource to a singular student and not allowing students to see each other
+
+
 - Federated Login/ SSO W/Cyber.Local
-    - Automated account creation using AWS CLI
+    
+
+- Automated account creation using AWS CLI
+
+
+
+
 - VPC provisioning - Actual Networking/ Creating networks for users
     - Site to site VPN/DNS/ETC 
         - Setting up Different regions
