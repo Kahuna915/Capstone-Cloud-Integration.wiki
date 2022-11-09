@@ -19,6 +19,11 @@ Bulk import IAM users into iam identity center:
 ![image](https://user-images.githubusercontent.com/62860262/200939673-affca52e-b639-4af3-9a3b-286a0f4ea757.png)
 
 - This requires a secret key and access key for the IAM account.
+### My script for creation of IAM users test:
+
+- I use Cloud formation to create a stack and run the script I created:
+
+![image](https://user-images.githubusercontent.com/62860262/200948695-a77ce71c-231f-4d86-999a-9668c6689a20.png)
 
 
 ## Resources used:
