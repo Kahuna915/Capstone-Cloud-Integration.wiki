@@ -29,6 +29,11 @@ Bulk import IAM users into iam identity center:
 
 ![image](https://user-images.githubusercontent.com/62860262/200948876-442bc2e7-8530-4a8b-b149-810987f72d42.png)
 
+- It failed, defined the policy incorrectly...let me try again.
+
+![image](https://user-images.githubusercontent.com/62860262/200949466-1dd994c3-cda0-448a-9aed-25fbc2a28873.png)
+
+
 
 ## Resources used:
 ### AWS AD on prem to cloud:
