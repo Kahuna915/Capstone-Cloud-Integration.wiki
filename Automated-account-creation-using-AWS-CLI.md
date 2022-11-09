@@ -30,3 +30,5 @@ https://docs.aws.amazon.com/singlesignon/latest/userguide/manage-your-identity-s
 https://aws.amazon.com/blogs/security/how-to-bulk-import-users-and-groups-from-csv-into-aws-sso/
 ### AWS control tower account import:
 https://aws.amazon.com/blogs/architecture/field-notes-enroll-existing-aws-accounts-into-aws-control-tower/ 
+### AWS to VSCode
+https://www.sqlshack.com/getting-started-with-aws-toolkit-for-visual-studio-code/
