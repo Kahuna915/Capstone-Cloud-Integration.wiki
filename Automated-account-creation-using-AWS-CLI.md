@@ -33,6 +33,17 @@ Bulk import IAM users into iam identity center:
 
 ![image](https://user-images.githubusercontent.com/62860262/200949466-1dd994c3-cda0-448a-9aed-25fbc2a28873.png)
 
+And on attempt 3 we have success:
+
+![image](https://user-images.githubusercontent.com/62860262/200951147-daecb893-1e0d-4585-9aae-5c7cc3255111.png)
+
+![image](https://user-images.githubusercontent.com/62860262/200951209-4547d4a6-1cea-483f-bacd-5aed34f69673.png)
+
+- And we see here the policy that was created:
+
+![image](https://user-images.githubusercontent.com/62860262/200951350-5705652a-a558-433d-af36-69e66b90c274.png)
+
+
 
 
 ## Resources used:
