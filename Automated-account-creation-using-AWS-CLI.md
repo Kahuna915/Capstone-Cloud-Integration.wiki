@@ -33,3 +33,4 @@ https://aws.amazon.com/blogs/architecture/field-notes-enroll-existing-aws-accoun
 ### AWS to VSCode & beginning of YAML
 https://www.sqlshack.com/getting-started-with-aws-toolkit-for-visual-studio-code/
 https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user.html
+https://www.techtarget.com/searchaws/video/Automate-user-and-group-creation-with-this-AWS-IAM-tutorial
