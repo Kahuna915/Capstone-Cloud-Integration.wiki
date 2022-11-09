@@ -25,6 +25,10 @@ Bulk import IAM users into iam identity center:
 
 ![image](https://user-images.githubusercontent.com/62860262/200948695-a77ce71c-231f-4d86-999a-9668c6689a20.png)
 
+- It is in progress...
+
+![image](https://user-images.githubusercontent.com/62860262/200948876-442bc2e7-8530-4a8b-b149-810987f72d42.png)
+
 
 ## Resources used:
 ### AWS AD on prem to cloud:
