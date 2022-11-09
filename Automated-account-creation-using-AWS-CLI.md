@@ -44,7 +44,7 @@ And on attempt 3 we have success:
 ![image](https://user-images.githubusercontent.com/62860262/200951350-5705652a-a558-433d-af36-69e66b90c274.png)
 
 - Here is my script:
-* [Creating Users Script through Cloud Formation](https://github.com/Kahuna915/Capstone-Design/blob/main/Creating%20users.yml)
+[Creating Users Script through Cloud Formation](https://github.com/Kahuna915/Capstone-Design/blob/main/Creating%20users.yml)
 
 
 ## Resources used:
