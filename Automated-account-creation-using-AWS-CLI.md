@@ -14,7 +14,11 @@ Bulk import IAM users into iam identity center:
 **In our case, we would need to automate the creation of accounts for the On Premise AD which is already created**
 
 - So what I began working on is working on a script that would mass important into an Identity Center Directory
+- I set up AWS CLI in Visual Studio Code:
 
+![image](https://user-images.githubusercontent.com/62860262/200939673-affca52e-b639-4af3-9a3b-286a0f4ea757.png)
+
+- This requires a secret key and access key for the IAM account.
 
 
 ## Resources used:
