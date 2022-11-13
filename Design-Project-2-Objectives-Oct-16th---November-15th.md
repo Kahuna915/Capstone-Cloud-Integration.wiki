@@ -13,14 +13,8 @@
 * [[Federated Login/ SSO W/Cyber.Local]]
 * [[Automated account creation using AWS CLI]]
 
-
-
-
 * [[Virtual Private Cloud]]
-    - Site to site VPN/DNS/ETC 
-        - Setting up Different regions
-        - Fileshare?
-	- Subnet planning
+
 - Billing Quotas / Credits for students
 - Admin logging
     - Cloudtrail for organizations
