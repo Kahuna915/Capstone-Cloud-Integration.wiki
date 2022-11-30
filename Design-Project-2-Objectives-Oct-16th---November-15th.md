@@ -16,10 +16,7 @@
 * [[Virtual Private Cloud]]
 
 - Billing Quotas / Credits for students
-- Admin logging
-    - Cloudtrail for organizations
-    - Audit manage
-    - AWS Detective
+
 
 ## Working demo for November 15th:
 - test organization configured with Admin accounts set up, some consolidated billing, networks defined, logging system in place, and federated login structure and student accounts created.
