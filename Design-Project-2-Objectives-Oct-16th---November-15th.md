@@ -15,7 +15,7 @@
 
 * [[Virtual Private Cloud]]
 
-- Billing Quotas / Credits for students
+* [[Billing Quotas / Credits for students]]
 
 
 ## Working demo for November 15th:
