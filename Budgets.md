@@ -1,7 +1,6 @@
 AWS Budgets displays all the information about the costs of your aws services.
 
 ![](https://lh3.googleusercontent.com/H9cLoU-2q5BfGoArVsrgJ2ylF3R2X1CUM3AeBXki4pJVz-rvfNVjkfcDCwewAkU-CYyAkyeV-OS9xVT08tqpLmCe8ujM1wR325kI5XJDi2PVRFEG7sSomtcuSasNxsFC0EvXoyREZMvO_Tean7kHIiQ7BtQX_HLg8q-40qIyuViCdwrlkWhm6Q=w1280)
-
 These are the types of budgets and what they encompass 
 
 ![](https://lh3.googleusercontent.com/cFLuGqfQ9PP8Ugys6cKOZT6_gfeHcL30lDVDoG1Q4OyJaB0WiU91cmi95zR1Jx99ITZG_xcR_ROZmXo5cId2e7k1zJPZBIRgeeC168QNgUkkvSt_gemQwzdFhsw4QyawM2JlxMSmOw1edPyT1Li6_JyYTVLrjrMEKRC4NyfgGjutTwmZ5hIZjA=w1280)
