@@ -1,0 +1,3 @@
+Free tier limits and an example of a usage case for them
+
+![](https://lh5.googleusercontent.com/t4UKEDg4NID7sOYLABnuChJgg1f20-WSSrzA_yKIGdL_E4XhyrwGY4g7oOTogeshT_ecbZPGHkdkfK0kbr2Eefev6fdHcG3Yhnn3_7K4c5fku5nKdo2Hw_JmijBTItMt04Mlw-AubaaYuBCHcwrTQtDcpkAfp3x1CqEFOSmFAEELmE2s3l202Q=w1280)
