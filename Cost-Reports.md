@@ -1,3 +1,3 @@
 AWS Cost Reports are a set of reports that provide detailed information about your AWS costs and usage. They include data such as the total cost of your AWS services, the amount of usage for each service, and the breakdown of costs by service, region, and account. The reports also provide insights into how you can optimize your AWS usage to reduce costs.
 
-![](https://lh3.googleusercontent.com/uFuGIdT2vVBSEUWXhP7G2b1-UsYjxbVz7_4tpH_IDJ2XHhgVeDOzHCdPTb9UuAcsXB6BRqnPuq-JsE8CbbcWJgl-FKEg8hEYVOs9My8SPjZjenw8zRpqSkMNLJSoOnOoYg=w1280)
+![](https://lh4.googleusercontent.com/Wvsnqb2vSEsXZAkQ-vf2hSaLCriCB_zJXeTsMauu0RhQuteux1YPk5SQWkC70pWpvAM_nj5npFTift6CDRF5c5IatubXtw4LhFx82i8sj38A9N5xSr1kS-FlMQK_UGrssA=w1280)
