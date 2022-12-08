@@ -1,0 +1,4 @@
+
+AWS Rightsizing is a process of optimizing the size, number, and type of AWS resources used to run an application or workload. It involves analyzing the current usage of resources and making adjustments to ensure that the most cost-effective and appropriate resources are being used. This can include scaling up or down compute instances, changing storage types, or switching to more cost-effective services. Rightsizing can help reduce costs by ensuring that only the necessary resources are being used for a given workload.
+
+![](https://lh4.googleusercontent.com/9tRFPw5Lg-RRbVBVH_NZ12t4t4uhCIfslLbnhcC1EPw0TTu3bBOy2cdij2DuZmtEm0csKjMpmoQkSHfJbHGvJjYo10Vq_TqR6FzfGY0K7arsZr8iJHqI7_eKMcd8aRrpBA=w1280)
