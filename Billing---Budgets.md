@@ -2,3 +2,8 @@
 * [[AWS Bills]]
 * [[Cost categories]]
 * [[Free Teir]]
+* [[Anomaly Detection]]
+* [[AutoSizing]]
+* [[Budgets]]
+* [[Cost Management]]
+* [[Cost Reports]]
