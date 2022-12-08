@@ -11,6 +11,43 @@ AWS Cost Categories value names | Names don't have to be unique
 The type and number of characters allowed in a AWS Cost Categories name and value name | Numbers: 0-9Unicode lettersSpace, if it's not used at the beginning or end of the nameThe following symbols: _ -
 The number of split charge rules for a cost category | 10
 
+
+cost allocation tags: they allow you to attach tags to services that will then create a new payment pool for each tag
+
+The maximum number of active cost allocation tag keys for each payer account
+500
+The number of cost allocation tag that can be activated or deactivated for one request (API)
+20
+The number of cost allocation tag that can be activated or deactivated for one request (UI)
+20
+
+
+
+
+
+Limit to the amount of billing items you can have
+
+Number of billing groups per payer account
+5,000
+Number of accounts per billing group
+1,000
+Number of pricing plans
+5,000
+Number of pricing rules
+50,000
+Number of pricing rules that can associate to a pricing plan
+500
+Number of pricing plans that can associate with a pricing rule
+1,000
+Number of custom line items
+50,000
+Number of source values that can associate to a percentage custom line item
+100
+Number of percentage custom that can associate to a flat custom line item
+100
+
+
+
 </div><br /></b><!--EndFragment-->
 </body>
 </html>
