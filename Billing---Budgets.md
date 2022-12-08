@@ -1,4 +1,4 @@
-*[[Billing]]
-*[[AWS Bills]]
-*[[Cost categories]]
-*[[Free Teir]]
+* [[Billing]]
+* [[AWS Bills]]
+* [[Cost categories]]
+* [[Free Teir]]
