@@ -4,4 +4,4 @@ Cost Categories : allows you to put cost items into groups and have the groups r
 
 An example of creating cost categories for each ou user
 
-![](https://lh3.googleusercontent.com/OuZEdpmVQeDQPjDWEbugB9hkCy1r98bFn0aaHZwIkI_7So8nkN8RQidrUftkSjxu_WcKtSKIHQvMNnsjO3Y2rz_E_w24-PsfmXRgEtRm0BSwUOlKAWZHGMpAzCK8dLTFYqU4huee-dx6IU33sMM_TJ1DJ_MDQEoNtvJONivsDPuFPyYDbcQIeg=w1280)
+![](https://lh6.googleusercontent.com/_-deryad5Jhvlc6e0IHh3RwnibJHDwtefP-qTcDdDp88sVrTrTCHYA0YDXHjtbReoBJNpEmIowjjQV6ciO5TnwKMaIgMKw3lTwb5rKe3A2-kk3SHtqfY9zxz_D9pMgt45hrebMWYybJASqbrd0bdLjeFW6zuBd1IXCGEpF13uPYknOs5r2nZIg=w1280)
