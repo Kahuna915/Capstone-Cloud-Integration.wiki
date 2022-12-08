@@ -1,4 +1,4 @@
-AWS Bills: an automatic breakdown of aws’s costs to the penny with detailed reporting on where and who the budget is coming from.
+Aws bills are the monthly or annual charges for using Amazon Web Services (AWS). They include the cost of services such as EC2, S3, RDS, and other AWS services. The bill also includes any applicable taxes and fees. The bill is generated based on usage and can be viewed in the AWS Billing Console.
 
 
 
