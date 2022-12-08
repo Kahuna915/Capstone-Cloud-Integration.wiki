@@ -1,3 +1,3 @@
 Free tier limits and an example of a usage case for them
 
-![](https://lh5.googleusercontent.com/t4UKEDg4NID7sOYLABnuChJgg1f20-WSSrzA_yKIGdL_E4XhyrwGY4g7oOTogeshT_ecbZPGHkdkfK0kbr2Eefev6fdHcG3Yhnn3_7K4c5fku5nKdo2Hw_JmijBTItMt04Mlw-AubaaYuBCHcwrTQtDcpkAfp3x1CqEFOSmFAEELmE2s3l202Q=w1280)
+![](https://lh4.googleusercontent.com/DnINYNM9bD1RkHJBwnd-kCmAQ00aRmZbbfHEFzN2zEFTwkUfbUuuwV_dvxkriH896xXLiRIIDJaeZp-tKOssz77XsB7E_0lwReE0TUqzLP0cIVHurnSCJsybhfMWB4t0LA0bI3tssq15WeXGoRONtUChhMKpur9Xwb4fulcZqcoqtW6ePZuBag=w1280)
