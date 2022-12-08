@@ -1,4 +1,5 @@
-AWS Budgets displays all the information about the costs of your aws services.
+
+Aws Budgets is a service that allows you to set custom budgets for your AWS services and receive alerts when your costs or usage exceed those thresholds. You can create custom budgets that alert you when your costs or usage exceed thresholds you define for up to three dimensions, such as cost type, service, and linked account. You can also create custom reports to track your costs over time. With Aws Budgets, you can easily monitor and manage your AWS spending.
 
 ![](https://lh4.googleusercontent.com/az4CoeM9LFGkPy359lk7n-b4Kt5Wrp6Toaz8q8JJhflfybBDWXYLyutGlhoXsARpA3vXwbN-xroTdqepIUsfkwrHBrTd6cph0QXyyhZ7BRgqGK8Cf6qbUqBWxMhU-SHC2Q=w1280)
 
