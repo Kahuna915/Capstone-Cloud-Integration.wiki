@@ -1,4 +1,4 @@
 
 AWS Anomaly Detection is a machine learning-based service that helps you detect anomalies in your time series data. It uses advanced algorithms to identify anomalous behavior in your data, such as sudden spikes or drops in values, or changes in the overall trend. It can be used to detect anomalies in metrics such as CPU utilization, latency, and throughput. With AWS Anomaly Detection, you can quickly identify and respond to unexpected changes in your data, helping you maintain the performance and reliability of your applications.
 
-![](https://lh3.googleusercontent.com/1XG3uugGcA3LsOMFCviyK3h_jhh-uJ-ZQy2-0zJBJ5jgBj4tErecINet98lz-c74LKbvBgU3ovlex3SmZjAkbP-Z3xtOL6cH3ACe2z-zf5Y45-G5DrFK64K-30Jc4V3IrP8H9la_EjuaXaK7Q3sk1hw6TNY9soVW9v5C4CCriDRf8rkwv-ZMdg=w1280)
+![](https://lh6.googleusercontent.com/9H_qBs_sKqQYrNrdCma3gDt3krUMDIvOGYTzeo7xBqho9ALYGDW8-GOuQ2DMRKpbnm8uPubBwekiarUsWUqMA80OXvXewqqpJwkBTDBxYpUGz92qHYIOxdca4ZDqH-HhRQ=w1280)
