@@ -18,10 +18,6 @@ Organization Set up (Tanner)
 - Test AD plan (Tanner)
     - Aws CLI- create accounts
     - Integrate a few admin accounts to cloud...Adams
-- Admin logging (Sid)
-    - Cloudtrail for organizations
-    - Audit manage
-    - AWS Detective
 
 ***
 ### Documentation
