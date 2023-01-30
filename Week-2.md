@@ -1,4 +1,4 @@
-> Noah:
+### Noah:
     > Accomplished:
         > Created a way to separate users based on regions but there is only 17 regions. Still working with tags but worst case scenario I can implement user separation via region based.
         > Have reached out to Adam to create a few test users for the organization. 
