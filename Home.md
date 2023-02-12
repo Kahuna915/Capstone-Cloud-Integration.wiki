@@ -11,6 +11,7 @@ Welcome to the Capstone-Design wiki!
         * [[Design Project 2 Objectives Oct 16th - November 15th]]
         * [Design Project 2 Demo Video](https://drive.google.com/file/d/1CQSkT10zNYXC0NdfxP9wM0DWQbV-v6U0/view?usp=sharing)
         * [Design Project 2 Demo Video(Alex)](https://drive.google.com/file/d/1c6-24bdO9v2DZGcrIsSUotjuZA8qyaxn/view?usp=share_link)
+        * [Sprint 1 Project video](https://drive.google.com/drive/folders/1xad23eNwh0vBGX-9gZabEG-YG5Jp8W_8)
         * [[Capstone Implementation Weekly Reflection]]
         * [[Abstract, Problem, & Purpose]]
        
