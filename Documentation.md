@@ -8,3 +8,4 @@
 * [[Automated account creation using AWS CLI]]
 * [[Virtual Private Cloud]]
 * [[Billing / Budgets]]
+* [OU Creation Script]https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml
