@@ -1,5 +1,7 @@
 Username: Administrator
+
 Password: Password1234!
+
 Setting up AD guide:
 https://github.com/Kahuna915/Tech-Journal/wiki/Server-2019%2C-ADDS-and-DNS
 Test users:
