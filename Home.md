@@ -11,6 +11,7 @@ Welcome to the Capstone-Design wiki!
         * [[Dependencies]]
         * [[Capstone Implementation Weekly Reflection]]
         * [[Documentation]]
+        * [References](https://github.com/Kahuna915/Capstone-Design/wiki/References)
         
        
        
