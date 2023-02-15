@@ -1,4 +1,4 @@
-# Design Project1 - Basic Organization Setup with AWS
+# Design Project 1 - Basic Organization Setup with AWS
 > Here we will setup our test environment for cyber.local cloud. We will then build upon this in the second half of the semester to make it fully functional. 
 
 ## [Project Kanbam](https://github.com/users/Kahuna915/projects/1)
