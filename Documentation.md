@@ -9,3 +9,4 @@
 * [[Virtual Private Cloud]]
 * [[Billing / Budgets]]
 * [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
+* [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
