@@ -4,3 +4,4 @@
 
 ## Sprint Two
 * [[Sprint Two Overview]]
+* [Sprint 2 Video](https://drive.google.com/file/d/18yrTdb3VmnBa68ohutJyFFIWXE-HDq5x/view?usp=sharing)
