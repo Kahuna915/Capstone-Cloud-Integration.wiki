@@ -48,7 +48,7 @@ Ultimately, the security risks associated with using AWS vs on-premises hardware
 
 
 
-Examples:
+Examples
  Let's assume that there is a  classroom of 10 students who will be using 4 virtual machines to run various software applications. 
 
 AWS:
@@ -64,7 +64,7 @@ Based on this comparison, it appears that running the virtual machines on AWS wo
 
 
 
-	For this example we are deciding to create a storage box with 900tb of capacity.
+For this example we are deciding to create a storage box with 900tb of capacity.
 AWS:
 
 With AWS, you can use Amazon S3 (Simple Storage Service) to store data. The cost of storing 900 TB of data on Amazon S3 would depend on the storage class you choose and the region where you want to store the data. For example, if you choose the S3 Standard storage class in the US East region, the cost would be $0.023 per GB per month. So, the cost of storing 900 TB of data would be:
