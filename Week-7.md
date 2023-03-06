@@ -15,3 +15,12 @@
        > Troubleshooting tactics
     > Things impacting capstone: 
        > N/A
+
+
+
+##Alex
+    >Created a document outlining the costs of onprem vs aws
+    >issues
+       >didnt have specifics about the class requirments
+    >things impacting capston:
+      >gained insite on what uses the aws environment will be used for
