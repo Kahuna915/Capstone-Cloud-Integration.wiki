@@ -11,4 +11,5 @@
 * [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
 * [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
 * [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
+* [[Onprem vs Cloud]]
 * [[Billing Protection]]
