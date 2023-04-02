@@ -8,3 +8,4 @@
 
 ## Sprint Three
 * [[Sprint Three Overview]]
+* [Sprint 3 Video](https://drive.google.com/drive/shared-with-me)
