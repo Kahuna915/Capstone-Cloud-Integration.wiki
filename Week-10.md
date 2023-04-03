@@ -18,3 +18,14 @@
     > Things impacting capstone: 
         > The email chains and getting approval
         > Not going into production environment anymore
+
+
+
+
+
+##Alex
+    >Created a report on the polices and services that can stop cost overrun 
+>Issues encountered and how you addressed them
+    >N/A
+>Skills acquired or strengthened and lessons learned
+    > Knowledge on all the mechanisms to stop cost overrun
