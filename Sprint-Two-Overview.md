@@ -43,3 +43,6 @@ Our demo will be the foundation of our organization. Users, Organizational Units
 ### Reflection
 How did the sprint go?
 The sprint went okay. I failed to realize that it was a three week sprint meaning I haven't finished the AD Connector but I am very close. Just waiting on permission from Devin and a service account created. Outside of that I didn't do much of anything else. Was really focusing on learning AD in the cloud. - Noah
+
+
+* [Sprint 2 Video](https://drive.google.com/file/d/18yrTdb3VmnBa68ohutJyFFIWXE-HDq5x/view?usp=sharing)
