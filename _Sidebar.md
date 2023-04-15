@@ -1,6 +1,4 @@
-### Homepage
-
-* [Cloud Integration Home](https://github.com/Kahuna915/Capstone-Design/wiki)
+### [Cloud Integration Home](https://github.com/Kahuna915/Capstone-Design/wiki)
 
 ### Background
 
