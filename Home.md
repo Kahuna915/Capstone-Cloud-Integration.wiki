@@ -23,6 +23,7 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 ### Documentation
 
  * [[Documentation]]
+ * [[Capstone Implementation Weekly Reflection]]
   
 
 ### Sources
