@@ -33,6 +33,9 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 
 ### Project Board
 
+* [Design Phase](https://github.com/users/Kahuna915/projects/1)
+* [Production Phase](https://github.com/users/Kahuna915/projects/2/views/1)
+
 ### Documentation
 
  * [[Documentation]]
