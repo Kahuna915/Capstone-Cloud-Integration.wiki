@@ -1,9 +1,9 @@
 
 ![image](https://user-images.githubusercontent.com/62860262/193156248-60ee410a-2e23-4f60-970c-ffc2a3db75ab.png)
 
-## Introduction
+## Executive Overview:
 
-Welcome to the Capstone Wiki. In this project we have worked on implementing a cloud component to Champlain College. This component would allow students to test and design technologies within their own environments from anywhere at anytime. With this being said, we needed to make sure everything was setup for students to not see each others work but also spend the schools money carelessly. The problems I have identified is what our group set out to solve. Although this project is not going into production. We hope our research will be the basis for Champlain's great transition to the cloud. 
+Welcome to the Capstone Wiki. In this project we have worked on implementing a cloud component to Champlain College. The integration of AWS into cyber.local to create one spot where user accounts, networks and billing are all centrally managed is fascinating. I reached out to Professor Adam Goldstein upon hearing about this and began asking questions. Growing up I have been very much intrigued in the Cloud because I believe that is the direction that the industry is moving. Everything will end up in the cloud at some point and so for our capstone, I wanted to explore/familiarize myself with it. I want to help to create an easier life for the faculty at Champlain College for all they have done for me. I believe the way forward is by moving the creation of user accounts, network managing, and all billing to the cloud is the way forward. My goal would be to first get familiarized with how AWS handles any service. From, here I would like to get a simple Active Directory with a few VPCs and work my way up to connecting to an on premise active directory. Through this I would want numerous scripts to automate all user creation and group formation process. Finally, I want to look at billing and create systems and a proper chain to set limitations on the environment. The problems I have identified is what our group set out to solve. Although this project is not going into production. We hope our research will be the basis for Champlain's great transition to the cloud. 
 
 ## Abstract
 
