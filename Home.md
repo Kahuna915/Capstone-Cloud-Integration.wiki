@@ -52,7 +52,7 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 
 
 
-* [[Topic Selection]]
+* [Topic Selection](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Potential-Topics)
     * [[Integrate AWS or Azure into Cyber.local]]
         * [[Design Phase]]
         * [[Implementation Phase]]
