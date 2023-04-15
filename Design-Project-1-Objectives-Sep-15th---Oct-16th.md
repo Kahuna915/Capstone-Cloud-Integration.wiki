@@ -27,3 +27,7 @@ Organization Set up (Tanner)
 
 ## Working demo for  October 16th:
     - test organization configured with Admin accounts set up, some consolidated billing, and student accounts created.
+
+## Project Design 1 Video
+
+* [Design Topic 1 Demo Video](https://drive.google.com/file/d/1gQSt7DG4QgdXt78Zg9dTCqEmhCiGfjaw/view?usp=sharing)
