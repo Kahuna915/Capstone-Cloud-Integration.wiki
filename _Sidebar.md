@@ -1,5 +1,3 @@
-* [Topic Selection](https://github.com/Kahuna915/Capstone-Design/wiki/Topic-Selection)
-    * [Cloud Integration Home](https://github.com/Kahuna915/Capstone-Design/wiki)
-        * [Design Project 1 Objectives](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-1-Objectives)
-        * [Design Project 2 Objectives](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-2-Objectives-Oct-16th---November-15th)
-        * [References](https://github.com/Kahuna915/Capstone-Design/wiki/References)
+## Home
+* [Homepage](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki)
+* [Cloud Integration Home](https://github.com/Kahuna915/Capstone-Design/wiki)
