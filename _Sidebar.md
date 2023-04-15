@@ -27,7 +27,6 @@
 
 ### [Research Resources](https://github.com/Kahuna915/Capstone-Design/wiki/References)
 
-### [Topic Decomposition]()
-* []()
+### [Topic Decomposition](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Topic-Decomposition)
 
 
