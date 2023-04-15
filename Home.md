@@ -3,6 +3,13 @@
 
 Welcome to the Capstone Wiki. In this project we have worked on implementing a cloud component to Champlain College. This component would allow students to test and design technologies within their own environments from anywhere at anytime. With this being said, we needed to make sure everything was setup for students to not see each others work but also spend the schools money carelessly. The problems I have identified is what our group set out to solve. Although this project is not going into production. We hope our research will be the basis for Champlain's great transition to the cloud. 
 
+
+| example | example2 |
+| ------- | -------- |
+| content | Content |
+
+
+
 * [[Topic Selection]]
     * [[Integrate AWS or Azure into Cyber.local]]
         * [[Abstract, Problem, & Purpose]]
