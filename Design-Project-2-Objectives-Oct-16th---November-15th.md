@@ -19,3 +19,8 @@
 
 ## Working demo for November 15th:
 - test organization configured with Admin accounts set up, some consolidated billing, networks defined, logging system in place, and federated login structure and student accounts created.
+
+## Design Stage 2 Video
+* [Design Project 2 Demo Video](https://drive.google.com/file/d/1CQSkT10zNYXC0NdfxP9wM0DWQbV-v6U0/view?usp=sharing)
+* [Design Project 2 Demo Video(Alex)](https://drive.google.com/file/d/1c6-24bdO9v2DZGcrIsSUotjuZA8qyaxn/view?usp=share_link)
+ 
