@@ -1,9 +1,6 @@
 ### [Cloud Integration Home](https://github.com/Kahuna915/Capstone-Design/wiki)
 
-### Background
-
-* [AWS History]()
-* [Our History]()
+### [Background-and-History]https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Background-and-History
 
 ### [Dependencies](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Dependencies)
 
