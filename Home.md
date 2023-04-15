@@ -20,18 +20,14 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 ## Design Phase
 
 * [[Design Project 1 Objectives Sep 15th - Oct 16th]]
-
 * [[Design Project 2 Objectives Oct 16th - November 15th]]
 
 
 ## Production Phase
 
 * [[Sprint One Overview]]
-
 * [[Sprint Two Overview]]
-
 * [[Sprint Three Overview]]
-
 * [[Sprint Four Overview]]
 
 
@@ -40,7 +36,6 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 ### Documentation
 
  * [[Documentation]]
-
  * [[Capstone Implementation Weekly Reflection]]
   
 
