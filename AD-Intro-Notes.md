@@ -4,6 +4,11 @@ Purpose:
 https://docs.aws.amazon.com/singlesignon/latest/userguide/manage-your-identity-source-ad.html 
 After connecting your corporate directory to IAM Identity Center, you can then grant your AD users or groups access to AWS accounts, cloud applications, or both. The point is have the champlain user linked to AWS accounts created by us and given appropriate permissions this way.
 
+AD Logic:
+
+![image](https://user-images.githubusercontent.com/62860262/232251369-9ae6c1db-5160-4420-b1f9-9fab7bac114f.png)
+
+
 Works for three services:
 Workspaces:
 https://us-east-1.console.aws.amazon.com/workspaces/v2/home?region=us-east-1# 
