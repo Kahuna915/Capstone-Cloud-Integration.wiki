@@ -51,3 +51,5 @@ We kept our test environment, but deleted almost everything. Solved separation, 
 
 Reflection
 The sprint went well. We had a bunch of breakthroughs in areas we were struggling. Due to the breakthroughs we have had a pretty good sprint. I believe we solved key issues which were limiting us from continuing. We also changed the path of the project slightly and believe this will help us be more efficient. By starting smaller and then getting bigger at the end.
+
+* [Sprint 1 Project video](https://drive.google.com/file/d/1AQ5k2f36WaGY8-ZnH83SP9mHE0zcLlnE/view?usp=share_link)
