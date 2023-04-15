@@ -1,4 +1,4 @@
-* [[AD noahs Notes]]
+* [[AD Intro Notes]]
 * [[Testing AD Connector]]
 * [[AD Live Connection]]
 * [[Admin Account Roles & Service Account Policies]]
