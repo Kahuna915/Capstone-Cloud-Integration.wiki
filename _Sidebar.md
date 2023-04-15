@@ -15,7 +15,7 @@
 * [Data-leak-Prevention-of-Cloud-based-products](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Data-leak-Prevention-of-Cloud-based-products)
 
 
-### Reflections
+### [Reflections](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Capstone-Implementation-Weekly-Reflection)
 * [Week-2](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-2)
 * [Week-3](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-3)
 * [Week-4](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-4)
