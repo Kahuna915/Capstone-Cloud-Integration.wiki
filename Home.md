@@ -22,7 +22,11 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 
 ### Documentation
 
+ * [[Documentation]]
+  
+
 ### Sources
+ * [References](https://github.com/Kahuna915/Capstone-Design/wiki/References)
 
 | example | example2 |
 | ------- | -------- |
