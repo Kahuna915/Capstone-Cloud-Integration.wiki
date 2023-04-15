@@ -7,7 +7,7 @@
 * [AWS History]()
 * [Our History]()
 
-### [Dependencies]()
+### [Dependencies](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Dependencies)
 
 ### Potential Topics
 
