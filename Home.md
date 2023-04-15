@@ -41,7 +41,7 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 * [[Background and History]]
 * [[Dependencies]]
 * [[Potential Topics]]
-* [[Topic Decomposition] ]
+* [[Topic Decomposition]]
 * [[Capstone Implementation Weekly Reflection]]
 
 ### Documentation
