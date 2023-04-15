@@ -1,4 +1,4 @@
-* [[AD initial Notes]]
+* [[AD noahs Notes]]
 * [[Testing AD Connector]]
 * [[AD Live Connection]]
 * [[Admin Account Roles & Service Account Policies]]
@@ -12,5 +12,5 @@
 * [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
 * [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
 * [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
-* [[On-prem vs Cloud]]
+* [[Onprem vs Cloud]]
 * [[Billing Protection]]
