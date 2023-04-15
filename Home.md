@@ -17,6 +17,19 @@ Computer resources are limited and rapidly changing. On premise devices that you
 
 The purpose of this capstone is for me and my team to understand how the cloud works. We all find the cloud absolutely fascinating and I strongly believe its a new technology that is world changing and has the potential to be altered slightly and improve life for many around the world. My hope is we can setup cyber.local but if not I believe the experience of working within a cloud and having this baseline setup is invaluable knowledge.
 
+## Design Phase
+* [[Design Project 1 Objectives Sep 15th - Oct 16th]]
+    * [Design Topic 1 Demo Video](https://drive.google.com/file/d/1gQSt7DG4QgdXt78Zg9dTCqEmhCiGfjaw/view?usp=sharing)
+* [[Design Project 2 Objectives Oct 16th - November 15th]]
+    * [Design Project 2 Demo Video](https://drive.google.com/file/d/1CQSkT10zNYXC0NdfxP9wM0DWQbV-v6U0/view?usp=sharing)
+    * [Design Project 2 Demo Video(Alex)](https://drive.google.com/file/d/1c6-24bdO9v2DZGcrIsSUotjuZA8qyaxn/view?usp=share_link)
+
+## Production Phase
+* [[Sprint One Overview]]
+* [[Sprint Two Overview]]
+* [[Sprint Three Overview]]
+* [[Sprint Four Overview]]
+
 
 ### Project Board
 
