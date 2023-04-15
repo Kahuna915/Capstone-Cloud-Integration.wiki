@@ -54,7 +54,6 @@ The purpose of this capstone is for me and my team to understand how the cloud w
 
 * [[Topic Selection]]
     * [[Integrate AWS or Azure into Cyber.local]]
-        * [[Abstract, Problem, & Purpose]]
         * [[Design Phase]]
         * [[Implementation Phase]]
         * [[Dependencies]]
