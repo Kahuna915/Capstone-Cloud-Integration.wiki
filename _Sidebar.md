@@ -40,7 +40,7 @@
 * []()
 * []()
 
-### [Research Resources]()
+### [Research Resources](https://github.com/Kahuna915/Capstone-Design/wiki/References)
 
 ### [Topic Decomposition]()
 * []()
