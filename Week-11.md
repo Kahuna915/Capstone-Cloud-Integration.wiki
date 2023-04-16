@@ -31,10 +31,10 @@
 
 
 ## Alex
-> Summery
-     > create documentation on how to implement cost overrun stops
-> issues 
-     >finding methods that didn't require you to be root or have special permissions 
-> Skills awauired
-     > working with json files
-> learning how to implemetn cost overrun protections
+    > Summery
+        > create documentation on how to implement cost overrun stops
+    > issues 
+        >finding methods that didn't require you to be root or have special permissions 
+    > Skills awauired
+        > working with json files
+    > learning how to implemetn cost overrun protections
