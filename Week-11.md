@@ -27,3 +27,14 @@
 * Creating Cloud Formation Templates
 #### Thoughts/Ideas
 * Unfortunately that we are no longer going to be integrated, it has hindered the team mentally and in general the whole point of this capstone.
+
+
+
+##Alex
+### Summery
+# create documentation on how to implement cost overrun stops
+### issues 
+# finding methods that didn't require you to be root or have special permissions 
+### Skills awauired
+# working with json files
+# learning how to implemetn cost overrun protections
