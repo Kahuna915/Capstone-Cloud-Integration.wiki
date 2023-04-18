@@ -14,3 +14,4 @@
 * [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
 * [[Onprem vs Cloud]]
 * [[Billing Protection]]
+* [[Noahs Notion AWS Guide]]
