@@ -128,16 +128,16 @@
 
 ### Documentation resource
 
-* [Reference 1](https://docs.aws.amazon.com/index.html](https://docs.aws.amazon.com/index.html)
+* [Reference 1](https://docs.aws.amazon.com/index.html)
 
-* [Reference 2](https://towardsthecloud.com/aws-cloud-practitioner-exam-guide](https://towardsthecloud.com/aws-cloud-practitioner-exam-guide)
+* [Reference 2](https://towardsthecloud.com/aws-cloud-practitioner-exam-guide)
 
 ## Practice Questions/Exams & Resources:
 
-* [Quiz 1](https://quizlet.com/275297341/amazon-cloud-practitioner-certification-flash-cards/](https://quizlet.com/275297341/amazon-cloud-practitioner-certification-flash-cards/)
+* [Quiz 1](https://quizlet.com/275297341/amazon-cloud-practitioner-certification-flash-cards/)
 
 * [Quiz 2](https://passemall.com/learn/test/free-aws-cloud-practitioner-practice-exam/aws-cloud-practitioner-test-6250832284614656/level-1)
 
-* [Quiz 3](https://quizlet.com/392359849/aws-cloud-practitioner-exam-questions-flash-cards/](https://quizlet.com/392359849/aws-cloud-practitioner-exam-questions-flash-cards/) 
+* [Quiz 3](https://quizlet.com/392359849/aws-cloud-practitioner-exam-questions-flash-cards/)
 
 * [Review Questions (I get wrong)](https://www.notion.so/Review-Questions-I-get-wrong-9e8b7439498542d899f583682d308519)
