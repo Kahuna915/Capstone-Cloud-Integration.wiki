@@ -1,4 +1,4 @@
-![mindmap](https://user-images.githubusercontent.com/62860262/192846472-6282abe9-8f2f-4e7f-895d-8ce3a9224f7d.jpg)
+![mindmap](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/f7601597113063310ab6b3233b789fd02d68735f/Capstone%20Mindmap.drawio.png)
 
 
 | Card Title | Footnotes |
