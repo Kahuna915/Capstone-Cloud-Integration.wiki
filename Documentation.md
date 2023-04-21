@@ -18,3 +18,6 @@
 * [[Noahs Notion AWS Guide]]
 * [[ Account Segmentation ]]
 * [[SCP Policies]]
+* [[ Account Security ]]
+* [[Network Map]]
+
