@@ -12,8 +12,8 @@
 # YAML File to automate the creation of EC2 instances with the Cyberlocal-EC2 Tag
 ```
 ---
-description: Automate creation of EC2 instance with tag "Cyberlocal-EC2"
 schemaVersion: '0.3'
+description: Automate creation of EC2 instance with tag "Cyberlocal-EC2"
 assumeRole: '{{AutomationAssumeRole}}'
 parameters:
   InstanceType:
@@ -58,5 +58,6 @@ Finished Product
 ![image](https://user-images.githubusercontent.com/70591825/233742867-3feb6d26-c9dc-4af4-bc74-f6f65c7d5291.png)  
 
 # Sources
-https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-authoring-runbooks-parent-child-example.html
+[Sample Runbooks](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-authoring-runbooks-parent-child-example.html)
+[Setting Up Automation](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-setup.html#automation-setup-configure-role)
 
