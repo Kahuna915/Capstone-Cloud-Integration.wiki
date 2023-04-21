@@ -53,12 +53,57 @@ mainSteps:
     - Name: InstanceId
       Selector: $..Instances[0].InstanceId
 ```
-
+# YAML file to delete instances unless they have a specific tag
+```
+---
+description: "Delete EC2 instances without 'cyberlocal-ec2' tag"
+schemaVersion: "0.3"
+assumeRole: "{{ AutomationAssumeRole }}"
+parameters:
+  InstanceTagName:
+    type: "String"
+    default: "cyberlocal-ec2"
+  Region:
+    type: "String"
+    default: "us-east-1"
+mainSteps:
+- name: "Find Instances"
+  action: "aws:executeAwsApi"
+  inputs:
+    Service: "EC2"
+    Api: "DescribeInstances"
+    Filters:
+    - Name: "tag-key"
+      Values:
+      - "{{ InstanceTagName }}"
+  outputs:
+    - Name: "InstanceIds"
+      Selector: "$.Reservations[*].Instances[*].InstanceId"
+- name: "Filter Instances"
+  action: "aws:invokeLambdaFunction"
+  inputs:
+    FunctionName: "arn:aws:lambda:{{ Region }}:{{ AWSAccountId }}:function:FilterEC2Instances"
+    Payload:
+      InstanceIds: "{{ InstanceIds }}"
+  outputs:
+    - Name: "FilteredInstanceIds"
+      Selector: "$.InstanceIds"
+- name: "Terminate Instances"
+  action: "aws:executeAwsApi"
+  inputs:
+    Service: "EC2"
+    Api: "TerminateInstances"
+    InstanceIds: "{{ FilteredInstanceIds }}"
+```
 Finished Product  
 ![image](https://user-images.githubusercontent.com/70591825/233742867-3feb6d26-c9dc-4af4-bc74-f6f65c7d5291.png)  
 # Log Systems Manager Automation
 Go in to the preferences and select `Send output to CloudWatch`  
 ![image](https://user-images.githubusercontent.com/70591825/233744969-0399c1d2-f9d6-4717-8285-5695671b7db4.png)
+
+# Troubleshooting
+https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-troubleshooting.html
+
 
 # Sources
 [Sample Runbooks](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-authoring-runbooks-parent-child-example.html)  
