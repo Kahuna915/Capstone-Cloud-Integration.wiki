@@ -7,7 +7,7 @@
 4. Select where you would want it to execute (We are going to do Simple Execution)    
 ![image](https://user-images.githubusercontent.com/70591825/233738357-80b0d611-b4c4-4c8f-8ff2-b7d46eab30ec.png)   
 5. Enter the Parameters  
-![image](https://user-images.githubusercontent.com/70591825/233738412-af7c70cf-ce68-4614-92c4-c05421680574.png)  
+![image](https://user-images.githubusercontent.com/70591825/233740868-9e2113b7-df43-4f04-b382-7ac871527ef2.png)
 
 # YAML File to automate the creation of EC2 instances with the Cyberlocal-EC2 Tag
 ```
