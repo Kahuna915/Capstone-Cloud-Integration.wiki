@@ -6,7 +6,7 @@ Week 1, we will need to create a new organization, set up billing, and create or
 
  [Create Organization](https://github.com/Kahuna915/Capstone-Design/wiki/AWS-Organization-Set-up) | Tanner (As we face various problems, I am putting creating a new organization on hold until we can smoothly transition into a production environment. Our testing will continue in the organization that was created last semester.)
 
- [Create OU](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-1-Objectives-Sep-15th---Oct-16th) | Tanner
+ [Create OU](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/OU-Structure) | Tanner
 
  [Set up billing](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-1-Objectives-Sep-15th---Oct-16th) | Alex
 
@@ -14,7 +14,7 @@ Week 1, we will need to create a new organization, set up billing, and create or
 
  Maximum Limit | Alex
 
- [Separation of Users](https://github.com/Kahuna915/Capstone-Cloud-Integration/issues/26) | Noah
+ [Separation of Users](https://github.com/Kahuna915/Capstone-Cloud-Integration/issues/26) | Noah & Tanner
 
 
 
@@ -31,7 +31,7 @@ In week 2, we will need to create users, optimize our budget reports, and create
 
  [Propogated Billing](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-2-Objectives-Oct-16th---November-15th) | Alex
 
- [Separate Users](https://github.com/Kahuna915/Capstone-Design/wiki/Design-Project-2-Objectives-Oct-16th---November-15th) | Noah and Tanner
+ [Separate Users](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Account-Segmentation) | Noah and Tanner
 
 Progress update
 At the end of week 2, we will need to do a progress update to make sure the team is at a good point.
