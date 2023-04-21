@@ -20,7 +20,9 @@ At the end of week 11, we will need to do a progress update to make sure the tea
 # Week 12
 In Week 12, we will fix GitHub up and work on the final presentation. 
 - [x] Clean up Github
-- [x] [Presentation/Powerpoint](https://docs.google.com/presentation/d/1HHvxoLcnDuWEMOmzxpMJ11I_-P8qwvSyW2qjkZUMBKw/edit?usp=sharing)
+- [x] [Presentation/Powerpoint - Tanner](https://docs.google.com/presentation/d/1HHvxoLcnDuWEMOmzxpMJ11I_-P8qwvSyW2qjkZUMBKw/edit?usp=sharing)
+- [x] [Presentation/Powerpoint - Noah](https://docs.google.com/presentation/d/1Af-FcTRXSeM2LYZkSD6QtuPk6hacu2QkdE3WzBwLQXw/edit?usp=sharing)
+- [x] [Presentation/Powerpoint - Alex](https://docs.google.com/presentation/d/1o5QmQ9URZQXqiG9lZcyMH54mU2X77lSY5X_mMSx7Wqo/edit?usp=sharing)
 - [ ] Admin to select student group
 
 ## Progress Update
