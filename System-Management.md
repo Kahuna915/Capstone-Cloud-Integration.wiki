@@ -54,7 +54,7 @@ pay-per-use | pay-per-use
 </body>
 </html>
 
-
+## [[Systems Manager Automation]]
 
 # How Cyber.AWS will use Systems Manager
 It looks like this would be a great tool to use for Automating the process of resetting EC2 systems
