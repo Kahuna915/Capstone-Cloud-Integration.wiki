@@ -14,7 +14,7 @@
 ---
 schemaVersion: '0.3'
 description: Automate creation of EC2 instance with tag "Cyberlocal-EC2"
-assumeRole: '{{AutomationAssumeRole}}'
+assumeRole: ''
 parameters:
   InstanceType:
     type: String
@@ -49,16 +49,13 @@ mainSteps:
         Tags:
           - Key: Name
             Value: '{{ TagValue }}'
-  outputs:
-    - Name: InstanceId
-      Selector: $..Instances[0].InstanceId
 ```
 # YAML file to delete instances unless they have a specific tag
 ```
 ---
 description: "Delete EC2 instances without 'cyberlocal-ec2' tag"
 schemaVersion: "0.3"
-assumeRole: "{{ AutomationAssumeRole }}"
+assumeRole: ""
 parameters:
   InstanceTagName:
     type: "String"
