@@ -4,6 +4,8 @@
 
 ### [Dependencies](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Dependencies)
 
+### [Documentation](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Documentation)  
+
 ### [Potential Topics](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Potential-Topics)
 
 * [Integrate-AWS-or-Azure-into-Cyber.local](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Integrate-AWS-or-Azure-into-Cyber.local)
