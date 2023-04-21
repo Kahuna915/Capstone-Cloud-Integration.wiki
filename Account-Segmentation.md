@@ -27,7 +27,7 @@ Including a tag in the `Condition` element of the policy will allow control base
 
 **"If you allow or deny users access to resources based on tags, you must consider explicitly denying users the ability to add those tags to or remove them from the same resources. Otherwise, it's possible for a user to circumvent your restrictions and gain access to a resource by modifying its tags."**
 
-## [[Tag resources for billing]]
+## [Tag resources for billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)
 
 
 
