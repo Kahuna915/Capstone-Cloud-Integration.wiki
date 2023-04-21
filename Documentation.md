@@ -16,3 +16,4 @@
 * [[Onprem vs Cloud]]
 * [[Billing Protection]]
 * [[Noahs Notion AWS Guide]]
+* [[ Account Segmentation ]]
