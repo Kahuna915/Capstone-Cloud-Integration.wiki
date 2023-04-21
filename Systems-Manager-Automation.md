@@ -18,6 +18,8 @@ Rate control automation queue quota | If you attempt to run more automations tha
 </body>
 </html>
 
+## [[Using Systems Manager Automation]]
+
 
 
 
