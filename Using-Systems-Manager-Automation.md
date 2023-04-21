@@ -9,4 +9,44 @@
 5. Enter the Parameters  
 ![image](https://user-images.githubusercontent.com/70591825/233738412-af7c70cf-ce68-4614-92c4-c05421680574.png)  
 
-
+# YAML File to automate the creation of EC2 instances with the Cyberlocal-EC2 Tag
+```
+---
+description: Automate creation of EC2 instance with tag "Cyberlocal-EC2"
+schemaVersion: '0.3'
+assumeRole: '{{ AutomationAssumeRole }}'
+parameters:
+  InstanceType:
+    type: String
+    default: t2.micro
+  ImageId:
+    type: String
+    default: ami-0c94855ba95c71c99
+  SubnetId:
+    type: String
+  SecurityGroupId:
+    type: String
+  KeyName:
+    type: String
+  TagValue:
+    type: String
+    default: Cyberlocal-EC2
+mainSteps:
+- name: Create instance
+  action: aws:createInstance
+  inputs:
+    InstanceType: '{{ InstanceType }}'
+    ImageId: '{{ ImageId }}'
+    SubnetId: '{{ SubnetId }}'
+    SecurityGroupIds:
+      - '{{ SecurityGroupId }}'
+    KeyName: '{{ KeyName }}'
+    TagSpecifications:
+      - ResourceType: instance
+        Tags:
+          - Key: Name
+            Value: '{{ TagValue }}'
+  outputs:
+    - Name: InstanceId
+      Selector: $..Instances[0].InstanceId
+```
