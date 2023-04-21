@@ -56,6 +56,9 @@ mainSteps:
 
 Finished Product  
 ![image](https://user-images.githubusercontent.com/70591825/233742867-3feb6d26-c9dc-4af4-bc74-f6f65c7d5291.png)  
+# Log Systems Manager Automation
+Go in to the preferences and select `Send output to CloudWatch`  
+![image](https://user-images.githubusercontent.com/70591825/233744969-0399c1d2-f9d6-4717-8285-5695671b7db4.png)
 
 # Sources
 [Sample Runbooks](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-authoring-runbooks-parent-child-example.html)  
