@@ -14,7 +14,7 @@
 ---
 description: Automate creation of EC2 instance with tag "Cyberlocal-EC2"
 schemaVersion: '0.3'
-assumeRole: '{{ AutomationAssumeRole }}'
+assumeRole: '{{AutomationAssumeRole}}'
 parameters:
   InstanceType:
     type: String
@@ -35,7 +35,7 @@ parameters:
     type: String
     default: Cyberlocal-EC2
 mainSteps:
-- name: Create-instance
+- name: Create_instance
   action: aws:runInstances
   inputs:
     InstanceType: '{{ InstanceType }}'
@@ -56,3 +56,7 @@ mainSteps:
 
 Finished Product  
 ![image](https://user-images.githubusercontent.com/70591825/233742867-3feb6d26-c9dc-4af4-bc74-f6f65c7d5291.png)  
+
+# Sources
+https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-authoring-runbooks-parent-child-example.html
+
