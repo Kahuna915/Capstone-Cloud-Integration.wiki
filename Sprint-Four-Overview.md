@@ -10,7 +10,7 @@ A meeting took place on Monday the 10th to discuss the objective of our final sp
 
 # Week 11
 In week 11, we will need to perform quality control for our budgeting as well as admin logging
-- [] Admin logging is in place
+- [ ] Admin logging is in place
 - [x] Budget reports are sent to the correct emails
 - [x] Correct Champlain Faculty have access
 
@@ -20,7 +20,7 @@ At the end of week 11, we will need to do a progress update to make sure the tea
 # Week 12
 In Week 12, we will fix GitHub up and work on the final presentation. 
 - [x] Clean up Github
-- [x] [Presentation/Powerpoint]()
+- [x] [Presentation/Powerpoint](https://docs.google.com/presentation/d/1HHvxoLcnDuWEMOmzxpMJ11I_-P8qwvSyW2qjkZUMBKw/edit?usp=sharing)
 - [ ] Admin to select student group
 
 ## Progress Update
