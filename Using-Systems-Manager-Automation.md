@@ -24,16 +24,19 @@ parameters:
     default: ami-0c94855ba95c71c99
   SubnetId:
     type: String
+    default: subnet-069ab8108ad7de9ec
   SecurityGroupId:
     type: String
+    default: sg-07938df6b1b695291
   KeyName:
     type: String
+    default: Cyberlocal
   TagValue:
     type: String
     default: Cyberlocal-EC2
 mainSteps:
-- name: Create instance
-  action: aws:createInstance
+- name: Create-instance
+  action: aws:runInstances
   inputs:
     InstanceType: '{{ InstanceType }}'
     ImageId: '{{ ImageId }}'
