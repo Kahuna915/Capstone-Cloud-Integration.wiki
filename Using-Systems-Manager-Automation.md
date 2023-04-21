@@ -50,3 +50,6 @@ mainSteps:
     - Name: InstanceId
       Selector: $..Instances[0].InstanceId
 ```
+
+Finished Product  
+![image](https://user-images.githubusercontent.com/70591825/233742867-3feb6d26-c9dc-4af4-bc74-f6f65c7d5291.png)  
