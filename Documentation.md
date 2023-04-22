@@ -32,6 +32,7 @@
 
 # Notes
 * [[Noahs Notion AWS Guide]]
+* [[Tanners Notion Cloud Practitioner Notes]]
 
 
 
