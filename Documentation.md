@@ -25,12 +25,14 @@
 * [[Consolidated Billing]]
 * [[Billing Protection]]
 * [[Onprem vs Cloud]]
+
 # Automation
 * [[Automated account creation using AWS CLI]]
 * [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
 * [[ System Management ]]
 * [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
 * [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
+* [[Potential Scripts]]
 
 # Notes
 * [[Noahs Notion AWS Guide]]
