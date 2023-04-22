@@ -15,6 +15,7 @@
 
 ## Policies
 * [[SCP Policies]]
+* [[Tags]]
 
 ## AD Connector
 * [[AD Intro Notes]]
