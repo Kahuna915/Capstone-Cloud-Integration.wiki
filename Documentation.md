@@ -1,25 +1,49 @@
+# Infrastructure
+* [[AWS Organization Set up]]
+* [[Virtual Private Cloud]]
+* [[Network Map]]
+* [[ NACL ]]
+## Accounts (Member,IAM, and Federated Users)
+* [[Admin Account Roles & Service Account Policies]]
+* [[ Account Segmentation ]]
+* [[Provisioning a single Resource to a student without seeing each other.]]
+* [[Federated Login/ SSO W/Cyber.Local]]
+## OU
+* [[ OU Structure ]]
+* [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
+## Policies
+* [[SCP Policies]]
+
+## AD Connector
 * [[AD Intro Notes]]
 * [[Testing AD Connector]]
 * [[AD Live Connection]]
-* [[Admin Account Roles & Service Account Policies]]
-* [[Consolidated Billing]]
-* [[AWS Organization Set up]]
-* [[Provisioning a single Resource to a student without seeing each other.]]
-* [[Federated Login/ SSO W/Cyber.Local]]
-* [[Automated account creation using AWS CLI]]
-* [[Virtual Private Cloud]]
+# Billing
 * [[Billing / Budgets]]
-* [[ OU Structure ]]
-* [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
-* [OU Creation, Account Creation & Security Policy](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation%26AccountCreation%26Policy.yml)
-* [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
-* [[Onprem vs Cloud]]
+* [[Consolidated Billing]]
 * [[Billing Protection]]
-* [[Noahs Notion AWS Guide]]
-* [[ Account Segmentation ]]
-* [[SCP Policies]]
+* [[Onprem vs Cloud]]
+# Automation
+* [[Automated account creation using AWS CLI]]
+* [IAM User Creation](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/Creating%20users.yml)
 * [[ System Management ]]
-* [[Network Map]]
-* [[ NACL ]]
+* [OU Creation Script](https://github.com/Kahuna915/Capstone-Cloud-Integration/blob/main/OU_Creation.yaml)
+
+# Notes
+* [[Noahs Notion AWS Guide]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
