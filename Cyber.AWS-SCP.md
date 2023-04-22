@@ -11,11 +11,11 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
 ## Student SCP
 - [x] Zero Billing Access
 - [x] Cannot leave the organization
-- [ ] Restrict access to Cloudtrail/Cloudwatch
-- [ ] Restrtic tagging capabilities
-- [ ] Restrict IAM roles/permissions (Do not allow users to get around their account restrictions by creating new IAM permissions/roles)
-- [ ] Prevent access to AWS Artifact (Students do not need to be seeing security compliance of our AWS organization)
-- [ ] Prevent AWS Backup
+- [x] Restrict access to Cloudtrail/Cloudwatch
+- [x] Restrtic tagging capabilities
+- [x] Restrict IAM roles/permissions (Do not allow users to get around their account restrictions by creating new IAM permissions/roles)
+- [x] Prevent access to AWS Artifact (Students do not need to be seeing security compliance of our AWS organization)
+- [x] Prevent AWS Backup
 ## Sandbox SCP
 - [x] Zero Billing Access
 - [x] Cannot leave the organization
