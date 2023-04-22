@@ -3,6 +3,7 @@
 * [[Virtual Private Cloud]]
 * [[Network Map]]
 * [[ NACL ]]
+* [[Changing management account]]
 ## Accounts (Member,IAM, and Federated Users)
 * [[Admin Account Roles & Service Account Policies]]
 * [[ Account Segmentation ]]
