@@ -21,6 +21,8 @@
 * [[AD Intro Notes]]
 * [[Testing AD Connector]]
 * [[AD Live Connection]]
+* [[Windows Server 2019 Core]]
+
 # Billing
 * [[Billing / Budgets]]
 * [[Consolidated Billing]]
