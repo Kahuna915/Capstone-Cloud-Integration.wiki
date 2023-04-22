@@ -10,7 +10,7 @@ Consolidated billing will provide reports for each member account and their spen
 3. Create an organization from the account that you want to be the management account. This can be changed after the creation. [[Changing management account]]
 4. Each month, the management account will be billed.
 
-
+# Features 
 Main cost calculator:
 https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/welcome.html
 https://aws.amazon.com/ec2/pricing/
