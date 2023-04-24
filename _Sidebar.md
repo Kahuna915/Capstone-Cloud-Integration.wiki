@@ -26,6 +26,7 @@
 * [Week-10](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-10)
 * [Week-11](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-11)
 * [Week-12](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-12)
+* [Week-13](https://github.com/Kahuna915/Capstone-Cloud-Integration/wiki/Week-13)
 
 ### [Research Resources](https://github.com/Kahuna915/Capstone-Design/wiki/References)
 
