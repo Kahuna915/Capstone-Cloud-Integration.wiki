@@ -56,7 +56,7 @@ The purpose of this capstone is for me and my team to understand how the cloud w
  * [References](https://github.com/Kahuna915/Capstone-Design/wiki/References)
 
 ### For our successors
-[[ Gameplan ]]
+  * [[ Gameplan ]]
 
 
 
