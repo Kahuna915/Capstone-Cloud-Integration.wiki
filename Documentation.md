@@ -4,7 +4,9 @@
 * [[Network Map]]
 * [[ NACL ]]
 * [[Changing management account]]
-* [[Closing an Account]]
+* [[Closing an Account]]  
+* [[Firewalls]] 
+
 ## Accounts (Member,IAM, and Federated Users)
 * [[Admin Account Roles & Service Account Policies]]
 * [[ Account Segmentation ]]
