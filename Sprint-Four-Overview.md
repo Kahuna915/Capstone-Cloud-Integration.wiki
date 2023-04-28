@@ -32,4 +32,4 @@ Week 12 progress update to see
 Our demo will be the foundation of our organization. Users, Organizational Units, AD joined, budget reports, and propagated billing for users.
 
 ### Reflection
-How did the sprint go?
+The sprint overall went well. The team was able to get a final presentation together for the showcase. Our product was alot of research but overall helped develop our skills.
