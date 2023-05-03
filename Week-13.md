@@ -24,3 +24,14 @@
         > Organization
     > Things impacting capstone: 
         > N/A
+
+## alex
+#### Summary
+* Worked on documentation
+* worked on Writing up procedure's for implementing cost controls
+* Created slide show for capstone
+* Wrote up Speach for capstone
+#### Issues
+* Making things interesting and finishing up
+#### Thoughts/Ideas
+* We should have gone with Azure
