@@ -29,10 +29,8 @@
 ## alex
 #### Summary
 * Worked on documentation
-* worked on Writing up procedure's for implementing cost controls
-* Created slide show for capstone
-* Wrote up Speach for capstone
+* found procedures for for implementing cost controls
 #### Issues
-* Making things intresting and finishing up
+*4/6 procedures found to limit cost overruns had to be done from mater acount
 #### Thoughts/Ideas
 * We should have gone with Azure
