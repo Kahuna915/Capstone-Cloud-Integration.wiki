@@ -25,3 +25,14 @@
 #### Thoughts/Ideas
 * Create Cloud Formation template for specific VPC in our environment
 * Potentially create a gameplan of how to conduct deploying a Hybrid-Cloud Environment in a more efficient and effective way
+
+## alex
+#### Summary
+* Worked on documentation
+* worked on Writing up procedure's for implementing cost controls
+* Created slide show for capstone
+* Wrote up Speach for capstone
+#### Issues
+* Making things intresting and finishing up
+#### Thoughts/Ideas
+* We should have gone with Azure
